@@ -23,5 +23,6 @@ All Features listed here are not in any particular order. If you would like to r
 * Add a pin board option for each category to pin inspirational quotes/images/videos/etc.
 * Add a share option for sharing between users
 * Create a Job view for organising tasks for different jobs
+* Add ability to do rosters for users
 
 
