@@ -6,6 +6,7 @@ All Features listed here are not in any particular order. If you would like to r
 * Generate installation instructions
 * Migrate to A RESTful service instead of directly to the MySQL database
 * Migrate to a cross-platform UI
+* Create a user login system  
 
 ## Timesheet View  
 * Create timesheets to hold collections of timesheet entries for both individuals and any number of other people
